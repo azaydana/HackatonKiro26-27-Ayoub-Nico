@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Mantener README y tareas al día",
+  "description": "Al cambiar los requisitos o el diseño, sincroniza tasks.md y la lista de comprobación del README.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [".kiro/specs/**/requirements.md", ".kiro/specs/**/design.md"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Los requisitos o el diseño han cambiado. Actualiza .kiro/specs/plataforma-donaciones/tasks.md para que cada requisito tenga tareas trazables (_Req X.Y_) y revisa que el README siga describiendo correctamente el arranque y las listas de comprobación de accesibilidad, responsive y protección de datos."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Tests del dominio al guardar",
+  "description": "Cuando se guarda un módulo de lógica fiscal o un test, ejecuta npm test y resume los fallos.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/js/domain/**/*.js", "tests/**/*.test.mjs"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Se ha modificado lógica de dominio. Ejecuta `npm test`. Si algún test falla, explica la causa y propone la corrección mínima. Si el cambio añade comportamiento nuevo sin test, crea el test en tests/ siguiendo el estilo node:test existente y referencia el requisito (Req X.Y) de .kiro/specs/plataforma-donaciones/requirements.md."
+  }
+}

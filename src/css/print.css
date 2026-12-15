@@ -1,0 +1,9 @@
+/* Req 4.3 — impresión limpia del certificado en A4 */
+@page { size: A4; margin: 18mm 16mm; }
+body { background: #fff !important; color: #000 !important; font-size: 11pt; }
+.site-header, .site-footer, .skip-link, .no-print, .toast-region, .panel-nav, .easy-read, .page-head .btn-row { display: none !important; }
+main, .container, .panel-layout { padding: 0 !important; margin: 0 !important; max-width: none !important; display: block !important; }
+.certificate { box-shadow: none !important; border: 0 !important; border-top: 6px solid #da291c !important; max-width: none !important; margin: 0 !important; padding: 0 !important; }
+a { color: #000 !important; text-decoration: none !important; }
+.rtable { box-shadow: none !important; }
+.rtable thead { position: static !important; width: auto !important; height: auto !important; clip: auto !important; }

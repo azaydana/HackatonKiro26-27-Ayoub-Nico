@@ -1,0 +1,44 @@
+# Plan de implementación
+
+- [x] 1. Configuración del proyecto
+  - [x] 1.1 Steering (producto, tech, estructura, accesibilidad, responsive, RGPD, normativa) — _Req 10, 11, 12_
+  - [x] 1.2 `package.json`, `server.mjs` con cabeceras de seguridad — _Req 13_
+- [x] 2. Dominio (puro y testeado)
+  - [x] 2.1 `nif.js`: DNI, NIE, NIF de entidad + naturaleza F/J/E — _Req 1.2, 2.2_
+  - [x] 2.2 `money.js`: parseo/formato de importes en céntimos — _Req 3.2_
+  - [x] 2.3 `deduction.js`: escalas por ejercicio, límite, recurrencia, IS — _Req 8.1–8.4_
+  - [x] 2.4 `certificate.js`: modelo de certificado individual y anual con menciones del art. 24 — _Req 4, 5_
+  - [x] 2.5 `pdf.js`: generador PDF sin dependencias — _Req 6_
+  - [x] 2.6 `periodic.js`: cálculo de cuotas vencidas — _Req 7.2_
+  - [x] 2.7 `modelo182.js`: registros tipo 1/2 y CSV — _Req 9_
+  - [x] 2.8 `mask.js`, `stats.js` — _Req 12.3, cuadro de mando_
+  - [x] 2.9 Tests `node:test` de todos los módulos — _Req 13.2_
+- [x] 3. Persistencia
+  - [x] 3.1 `repository.js` con validación y semilla — _Req 1–3, 13.1_
+  - [x] 3.2 `crypto.js` PBKDF2 — _Req 12.5_
+- [x] 4. Interfaz base accesible y responsive
+  - [x] 4.1 Layout: skip link, cabecera, menú plegable, pie legal — _Req 10.1, 11.1, 12.1_
+  - [x] 4.2 Router accesible (título, foco, anuncio) — _Req 10.3_
+  - [x] 4.3 Panel de accesibilidad (contraste, texto, movimiento, voz, lectura fácil) — _Req 10.4_
+  - [x] 4.4 Tablas responsive y gráfico SVG con tabla alternativa — _Req 11.2_
+- [x] 5. Vistas públicas
+  - [x] 5.1 Inicio generado con la ficha de la entidad (misión, cifras, contacto) — _Req 1.4_
+  - [x] 5.2 Dona: importe + frecuencia + datos fiscales + consentimiento + "Hacienda te devuelve" — _Req 2.5, 3, 7.1, 8.5_
+  - [x] 5.3 Confirmación con certificado en pantalla, impresión y PDF — _Req 4, 6_
+  - [x] 5.4 Desgrava: simulador público — _Req 8_
+  - [x] 5.5 Mi área de donante: histórico, certificados, exportar y suprimir datos — _Req 12.4_
+  - [x] 5.5.1 Donar con la sesión de Mi área iniciada reutilizando los datos guardados — _Req 2.6, 2.7, 2.8_
+  - [x] 5.6 Textos legales orientativos — _Req 12.1_
+  - [x] 5.7 Aviso de bienvenida (cookies + accesibilidad + prototipo) con `<dialog>` accesible, registro de la elección y reapertura desde el pie — _Req 12.6–12.10, 10.4_
+- [x] 6. Panel de la entidad
+  - [x] 6.1 Acceso con contraseña cifrada — _Req 12.5_
+  - [x] 6.2 Cuadro de mando de impacto — _Paso 4 del recorrido_
+  - [x] 6.3 Ficha de la entidad — _Req 1_
+  - [x] 6.4 Donantes: alta, listado enmascarado, ficha con histórico y recurrencia — _Req 2, 7.3, 8.6_
+  - [x] 6.5 Donaciones: registro y listado; periódicas y cuotas pendientes — _Req 3, 7_
+  - [x] 6.6 Certificados individual y anual — _Req 4, 5, 6_
+  - [x] 6.7 Simulador con donante registrado — _Req 8.2_
+  - [x] 6.8 Exportación modelo 182 (TXT + CSV + vista previa) — _Req 9_
+- [x] 7. Datos sintéticos (`scripts/generate-seed.mjs` → `data/seed.json`) — _Req 13.1_
+- [x] 8. Verificación con Chrome DevTools: 320/375/768/1024/1440 px, teclado, contraste — _Req 10, 11_
+- [x] 9. README (arranque + listas de comprobación) y guion del pitch

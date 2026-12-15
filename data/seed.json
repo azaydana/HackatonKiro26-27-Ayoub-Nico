@@ -1,0 +1,3242 @@
+{
+  "generatedAt": "2026-11-30",
+  "notice": "DATOS FICTICIOS generados por scripts/generate-seed.mjs. No corresponden a personas ni entidades reales.",
+  "entity": {
+    "name": "Fundación Nube Común",
+    "nif": "G9567206I",
+    "address": {
+      "street": "Paseo de la Solidaridad, 7",
+      "postalCode": "50001",
+      "city": "Zaragoza",
+      "province": "Zaragoza"
+    },
+    "phone": "976 000 000",
+    "email": "hola@nubecomun.example",
+    "mission": "Acompañamos a familias en situación de vulnerabilidad en Aragón con alimentación, refuerzo escolar y orientación laboral, para que nadie se quede atrás.",
+    "law49": true,
+    "priorityActivity": false,
+    "registry": "Registro de Fundaciones de la Comunidad Autónoma de Aragón",
+    "founded": 2009,
+    "signer": {
+      "name": "Marta Ibáñez Soler",
+      "role": "Presidenta del Patronato"
+    },
+    "contactPerson": "Ibáñez Soler Marta",
+    "impact": {
+      "people": 1240,
+      "volunteers": 85,
+      "meals": 36500,
+      "projects": 6
+    }
+  },
+  "donors": [
+    {
+      "id": "d1",
+      "type": "F",
+      "firstName": "Noa",
+      "lastName1": "Jiménez",
+      "lastName2": "Pérez",
+      "nif": "57065968R",
+      "address": {
+        "street": "Calle del Carmen, 93",
+        "postalCode": "22001",
+        "city": "Huesca",
+        "province": "Huesca"
+      },
+      "email": "donante1@correo.example",
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d2",
+      "type": "F",
+      "firstName": "Adrián",
+      "lastName1": "Jiménez",
+      "lastName2": "Sánchez",
+      "nif": "44041263N",
+      "address": {
+        "street": "Calle Mayor, 16",
+        "postalCode": "50600",
+        "city": "Ejea de los Caballeros",
+        "province": "Zaragoza"
+      },
+      "email": "donante2@correo.example",
+      "createdAt": "2023-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d3",
+      "type": "F",
+      "firstName": "Javier",
+      "lastName1": "Moreno",
+      "lastName2": "Álvarez",
+      "nif": "16629454V",
+      "address": {
+        "street": "Paseo de la Constitución, 83",
+        "postalCode": "50010",
+        "city": "Zaragoza",
+        "province": "Zaragoza"
+      },
+      "email": "donante3@correo.example",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d4",
+      "type": "F",
+      "firstName": "Aitana",
+      "lastName1": "Martín",
+      "lastName2": "Moreno",
+      "nif": "54956727K",
+      "address": {
+        "street": "Avenida de Madrid, 75",
+        "postalCode": "44001",
+        "city": "Teruel",
+        "province": "Teruel"
+      },
+      "email": "donante4@correo.example",
+      "createdAt": "2023-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d5",
+      "type": "F",
+      "firstName": "Pablo",
+      "lastName1": "Álvarez",
+      "lastName2": "Ruiz",
+      "nif": "58545701Y",
+      "address": {
+        "street": "Paseo de la Constitución, 119",
+        "postalCode": "28013",
+        "city": "Madrid",
+        "province": "Madrid"
+      },
+      "email": "donante5@correo.example",
+      "createdAt": "2022-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d6",
+      "type": "F",
+      "firstName": "Sofía",
+      "lastName1": "Navarro",
+      "lastName2": "Aznar",
+      "nif": "80948336C",
+      "address": {
+        "street": "Calle de la Paz, 15",
+        "postalCode": "50001",
+        "city": "Zaragoza",
+        "province": "Zaragoza"
+      },
+      "email": "donante6@correo.example",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d7",
+      "type": "F",
+      "firstName": "Lucía",
+      "lastName1": "Martín",
+      "lastName2": "Lahoz",
+      "nif": "32933215K",
+      "address": {
+        "street": "Avenida de Madrid, 62",
+        "postalCode": "08001",
+        "city": "Barcelona",
+        "province": "Barcelona"
+      },
+      "email": "donante7@correo.example",
+      "createdAt": "2022-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d8",
+      "type": "F",
+      "firstName": "Javier",
+      "lastName1": "Martín",
+      "lastName2": "Martín",
+      "nif": "34805193Y",
+      "address": {
+        "street": "Avenida de Madrid, 47",
+        "postalCode": "44001",
+        "city": "Teruel",
+        "province": "Teruel"
+      },
+      "email": "donante8@correo.example",
+      "createdAt": "2022-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d9",
+      "type": "F",
+      "firstName": "Marcos",
+      "lastName1": "Lasheras",
+      "lastName2": "Aznar",
+      "nif": "81661308S",
+      "address": {
+        "street": "Calle San Vicente, 105",
+        "postalCode": "50010",
+        "city": "Zaragoza",
+        "province": "Zaragoza"
+      },
+      "email": "",
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d10",
+      "type": "F",
+      "firstName": "Carmen",
+      "lastName1": "Gómez",
+      "lastName2": "Álvarez",
+      "nif": "48340375X",
+      "address": {
+        "street": "Paseo de la Constitución, 36",
+        "postalCode": "46001",
+        "city": "Valencia",
+        "province": "Valencia"
+      },
+      "email": "donante10@correo.example",
+      "createdAt": "2023-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d11",
+      "type": "F",
+      "firstName": "Valeria",
+      "lastName1": "Sánchez",
+      "lastName2": "Hernández",
+      "nif": "87321368M",
+      "address": {
+        "street": "Calle Mayor, 74",
+        "postalCode": "44001",
+        "city": "Teruel",
+        "province": "Teruel"
+      },
+      "email": "donante11@correo.example",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d12",
+      "type": "F",
+      "firstName": "Manuel",
+      "lastName1": "García",
+      "lastName2": "García",
+      "nif": "87345709N",
+      "address": {
+        "street": "Calle del Carmen, 75",
+        "postalCode": "08001",
+        "city": "Barcelona",
+        "province": "Barcelona"
+      },
+      "email": "",
+      "createdAt": "2022-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d13",
+      "type": "F",
+      "firstName": "Iker",
+      "lastName1": "Lahoz",
+      "lastName2": "Ruiz",
+      "nif": "67644453G",
+      "address": {
+        "street": "Avenida de América, 39",
+        "postalCode": "44001",
+        "city": "Teruel",
+        "province": "Teruel"
+      },
+      "email": "donante13@correo.example",
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d14",
+      "type": "F",
+      "firstName": "Paula",
+      "lastName1": "Ruiz",
+      "lastName2": "Díaz",
+      "nif": "94814526Q",
+      "address": {
+        "street": "Calle Mayor, 82",
+        "postalCode": "22001",
+        "city": "Huesca",
+        "province": "Huesca"
+      },
+      "email": "donante14@correo.example",
+      "createdAt": "2023-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d15",
+      "type": "F",
+      "firstName": "Leo",
+      "lastName1": "Romero",
+      "lastName2": "Pérez",
+      "nif": "27739463Z",
+      "address": {
+        "street": "Calle Mayor, 12",
+        "postalCode": "08001",
+        "city": "Barcelona",
+        "province": "Barcelona"
+      },
+      "email": "donante15@correo.example",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d16",
+      "type": "F",
+      "firstName": "Aitana",
+      "lastName1": "Blasco",
+      "lastName2": "Lasheras",
+      "nif": "47868175T",
+      "address": {
+        "street": "Calle del Carmen, 52",
+        "postalCode": "28013",
+        "city": "Madrid",
+        "province": "Madrid"
+      },
+      "email": "",
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d17",
+      "type": "F",
+      "firstName": "Aitana",
+      "lastName1": "Díaz",
+      "lastName2": "Pérez",
+      "nif": "81481260B",
+      "address": {
+        "street": "Calle del Carmen, 60",
+        "postalCode": "22001",
+        "city": "Huesca",
+        "province": "Huesca"
+      },
+      "email": "donante17@correo.example",
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d18",
+      "type": "F",
+      "firstName": "Leo",
+      "lastName1": "Blasco",
+      "lastName2": "Díaz",
+      "nif": "20550616R",
+      "address": {
+        "street": "Calle San Vicente, 26",
+        "postalCode": "50600",
+        "city": "Ejea de los Caballeros",
+        "province": "Zaragoza"
+      },
+      "email": "donante18@correo.example",
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d19",
+      "type": "F",
+      "firstName": "Daniel",
+      "lastName1": "Martín",
+      "lastName2": "Jiménez",
+      "nif": "54911255C",
+      "address": {
+        "street": "Calle San Vicente, 116",
+        "postalCode": "44001",
+        "city": "Teruel",
+        "province": "Teruel"
+      },
+      "email": "donante19@correo.example",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d20",
+      "type": "F",
+      "firstName": "Adrián",
+      "lastName1": "Hernández",
+      "lastName2": "Navarro",
+      "nif": "87399529N",
+      "address": {
+        "street": "Avenida de Madrid, 105",
+        "postalCode": "50001",
+        "city": "Zaragoza",
+        "province": "Zaragoza"
+      },
+      "email": "donante20@correo.example",
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d21",
+      "type": "F",
+      "firstName": "Álvaro",
+      "lastName1": "Aznar",
+      "lastName2": "Martín",
+      "nif": "56749358D",
+      "address": {
+        "street": "Calle Mayor, 50",
+        "postalCode": "08001",
+        "city": "Barcelona",
+        "province": "Barcelona"
+      },
+      "email": "",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d22",
+      "type": "F",
+      "firstName": "Noa",
+      "lastName1": "Romero",
+      "lastName2": "Moreno",
+      "nif": "37087154E",
+      "address": {
+        "street": "Calle San Vicente, 116",
+        "postalCode": "08001",
+        "city": "Barcelona",
+        "province": "Barcelona"
+      },
+      "email": "donante22@correo.example",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d23",
+      "type": "F",
+      "firstName": "Martina",
+      "lastName1": "García",
+      "lastName2": "Gómez",
+      "nif": "87180623C",
+      "address": {
+        "street": "Calle Mayor, 98",
+        "postalCode": "44001",
+        "city": "Teruel",
+        "province": "Teruel"
+      },
+      "email": "",
+      "createdAt": "2023-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d24",
+      "type": "F",
+      "firstName": "Noa",
+      "lastName1": "Moreno",
+      "lastName2": "García",
+      "nif": "72074474H",
+      "address": {
+        "street": "Avenida de Madrid, 119",
+        "postalCode": "44001",
+        "city": "Teruel",
+        "province": "Teruel"
+      },
+      "email": "",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d25",
+      "type": "F",
+      "firstName": "Hugo",
+      "lastName1": "Martínez",
+      "lastName2": "Blasco",
+      "nif": "14097484W",
+      "address": {
+        "street": "Calle San Vicente, 23",
+        "postalCode": "50001",
+        "city": "Zaragoza",
+        "province": "Zaragoza"
+      },
+      "email": "donante25@correo.example",
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d26",
+      "type": "F",
+      "firstName": "Lucía",
+      "lastName1": "Díaz",
+      "lastName2": "Lahoz",
+      "nif": "14763345J",
+      "address": {
+        "street": "Paseo de la Constitución, 20",
+        "postalCode": "50600",
+        "city": "Ejea de los Caballeros",
+        "province": "Zaragoza"
+      },
+      "email": "",
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2022-01-15T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d27",
+      "type": "J",
+      "businessName": "Construcciones Valdeverde, S.L.",
+      "nif": "B20000006",
+      "address": {
+        "street": "Calle de la Paz, 44",
+        "postalCode": "44001",
+        "city": "Teruel",
+        "province": "Teruel"
+      },
+      "email": "",
+      "createdAt": "2023-02-01T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2023-02-01T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d28",
+      "type": "J",
+      "businessName": "Asesoría Moncayo Consultores, S.L.",
+      "nif": "B21375316",
+      "address": {
+        "street": "Calle San Vicente, 61",
+        "postalCode": "50600",
+        "city": "Ejea de los Caballeros",
+        "province": "Zaragoza"
+      },
+      "email": "",
+      "createdAt": "2023-02-01T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2023-02-01T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d29",
+      "type": "J",
+      "businessName": "Librería El Faro Azul, S.L.",
+      "nif": "B22750624",
+      "address": {
+        "street": "Calle Mayor, 102",
+        "postalCode": "28013",
+        "city": "Madrid",
+        "province": "Madrid"
+      },
+      "email": "",
+      "createdAt": "2023-02-01T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2023-02-01T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d30",
+      "type": "J",
+      "businessName": "Distribuciones Cierzo Norte, S.A.",
+      "nif": "B24125932",
+      "address": {
+        "street": "Calle del Carmen, 62",
+        "postalCode": "08001",
+        "city": "Barcelona",
+        "province": "Barcelona"
+      },
+      "email": "",
+      "createdAt": "2023-02-01T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2023-02-01T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    },
+    {
+      "id": "d31",
+      "type": "J",
+      "businessName": "Cooperativa Agraria Vega Alta, S. Coop.",
+      "nif": "B25501248",
+      "address": {
+        "street": "Avenida de Madrid, 87",
+        "postalCode": "50010",
+        "city": "Zaragoza",
+        "province": "Zaragoza"
+      },
+      "email": "",
+      "createdAt": "2023-02-01T10:00:00.000Z",
+      "consent": {
+        "version": "1.0",
+        "acceptedAt": "2023-02-01T10:00:00.000Z",
+        "channel": "panel"
+      },
+      "status": "activo"
+    }
+  ],
+  "donations": [
+    {
+      "donorId": "d9",
+      "date": "2022-04-23",
+      "amountCents": 8000,
+      "method": "Transferencia",
+      "id": "n1",
+      "ref": "2022-000001",
+      "createdAt": "2022-04-23T09:00:00.000Z"
+    },
+    {
+      "donorId": "d18",
+      "date": "2022-10-18",
+      "amountCents": 19000,
+      "method": "Tarjeta",
+      "id": "n2",
+      "ref": "2022-000002",
+      "createdAt": "2022-10-18T09:00:00.000Z"
+    },
+    {
+      "donorId": "d6",
+      "date": "2022-11-19",
+      "amountCents": 19000,
+      "method": "Efectivo",
+      "id": "n3",
+      "ref": "2022-000003",
+      "createdAt": "2022-11-19T09:00:00.000Z"
+    },
+    {
+      "donorId": "d5",
+      "date": "2022-11-24",
+      "amountCents": 19000,
+      "method": "Bizum",
+      "id": "n4",
+      "ref": "2022-000004",
+      "createdAt": "2022-11-24T09:00:00.000Z"
+    },
+    {
+      "donorId": "d4",
+      "date": "2022-11-28",
+      "amountCents": 12000,
+      "method": "Domiciliación",
+      "id": "n5",
+      "ref": "2022-000005",
+      "createdAt": "2022-11-28T09:00:00.000Z"
+    },
+    {
+      "donorId": "d8",
+      "date": "2022-12-04",
+      "amountCents": 26000,
+      "method": "Bizum",
+      "id": "n6",
+      "ref": "2022-000006",
+      "createdAt": "2022-12-04T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2022-12-13",
+      "amountCents": 29000,
+      "method": "Domiciliación",
+      "id": "n7",
+      "ref": "2022-000007",
+      "createdAt": "2022-12-13T09:00:00.000Z"
+    },
+    {
+      "donorId": "d7",
+      "date": "2022-12-16",
+      "amountCents": 26000,
+      "method": "Tarjeta",
+      "id": "n8",
+      "ref": "2022-000008",
+      "createdAt": "2022-12-16T09:00:00.000Z"
+    },
+    {
+      "donorId": "d3",
+      "date": "2022-12-19",
+      "amountCents": 18000,
+      "method": "Tarjeta",
+      "id": "n9",
+      "ref": "2022-000009",
+      "createdAt": "2022-12-19T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2022-12-20",
+      "amountCents": 16000,
+      "method": "Domiciliación",
+      "id": "n10",
+      "ref": "2022-000010",
+      "createdAt": "2022-12-20T09:00:00.000Z"
+    },
+    {
+      "donorId": "d13",
+      "date": "2023-03-24",
+      "amountCents": 4500,
+      "method": "Bizum",
+      "id": "n11",
+      "ref": "2023-000001",
+      "createdAt": "2023-03-24T09:00:00.000Z"
+    },
+    {
+      "donorId": "d15",
+      "date": "2023-04-05",
+      "amountCents": 18000,
+      "method": "Domiciliación",
+      "id": "n12",
+      "ref": "2023-000002",
+      "createdAt": "2023-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d30",
+      "date": "2023-06-07",
+      "amountCents": 290000,
+      "method": "Transferencia",
+      "id": "n13",
+      "ref": "2023-000003",
+      "createdAt": "2023-06-07T09:00:00.000Z"
+    },
+    {
+      "donorId": "d13",
+      "date": "2023-07-07",
+      "amountCents": 12000,
+      "method": "Efectivo",
+      "id": "n14",
+      "ref": "2023-000004",
+      "createdAt": "2023-07-07T09:00:00.000Z"
+    },
+    {
+      "donorId": "d14",
+      "date": "2023-08-07",
+      "amountCents": 1500,
+      "method": "Bizum",
+      "id": "n15",
+      "ref": "2023-000005",
+      "createdAt": "2023-08-07T09:00:00.000Z"
+    },
+    {
+      "donorId": "d16",
+      "date": "2023-08-18",
+      "amountCents": 9500,
+      "method": "Bizum",
+      "id": "n16",
+      "ref": "2023-000006",
+      "createdAt": "2023-08-18T09:00:00.000Z"
+    },
+    {
+      "donorId": "d20",
+      "date": "2023-09-23",
+      "amountCents": 5000,
+      "method": "Bizum",
+      "id": "n17",
+      "ref": "2023-000007",
+      "createdAt": "2023-09-23T09:00:00.000Z"
+    },
+    {
+      "donorId": "d31",
+      "date": "2023-10-08",
+      "amountCents": 300000,
+      "method": "Transferencia",
+      "id": "n18",
+      "ref": "2023-000008",
+      "createdAt": "2023-10-08T09:00:00.000Z"
+    },
+    {
+      "donorId": "d28",
+      "date": "2023-11-03",
+      "amountCents": 200000,
+      "method": "Transferencia",
+      "id": "n19",
+      "ref": "2023-000009",
+      "createdAt": "2023-11-03T09:00:00.000Z"
+    },
+    {
+      "donorId": "d3",
+      "date": "2023-11-04",
+      "amountCents": 18000,
+      "method": "Domiciliación",
+      "id": "n20",
+      "ref": "2023-000010",
+      "createdAt": "2023-11-04T09:00:00.000Z"
+    },
+    {
+      "donorId": "d7",
+      "date": "2023-11-06",
+      "amountCents": 26000,
+      "method": "Transferencia",
+      "id": "n21",
+      "ref": "2023-000011",
+      "createdAt": "2023-11-06T09:00:00.000Z"
+    },
+    {
+      "donorId": "d8",
+      "date": "2023-11-06",
+      "amountCents": 28500,
+      "method": "Efectivo",
+      "id": "n22",
+      "ref": "2023-000012",
+      "createdAt": "2023-11-06T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2023-11-07",
+      "amountCents": 31500,
+      "method": "Efectivo",
+      "id": "n23",
+      "ref": "2023-000013",
+      "createdAt": "2023-11-07T09:00:00.000Z"
+    },
+    {
+      "donorId": "d27",
+      "date": "2023-11-09",
+      "amountCents": 280000,
+      "method": "Transferencia",
+      "id": "n24",
+      "ref": "2023-000014",
+      "createdAt": "2023-11-09T09:00:00.000Z"
+    },
+    {
+      "donorId": "d11",
+      "date": "2023-11-10",
+      "amountCents": 1500,
+      "method": "Efectivo",
+      "id": "n25",
+      "ref": "2023-000015",
+      "createdAt": "2023-11-10T09:00:00.000Z"
+    },
+    {
+      "donorId": "d29",
+      "date": "2023-11-27",
+      "amountCents": 140000,
+      "method": "Transferencia",
+      "id": "n26",
+      "ref": "2023-000016",
+      "createdAt": "2023-11-27T09:00:00.000Z"
+    },
+    {
+      "donorId": "d4",
+      "date": "2023-12-09",
+      "amountCents": 12000,
+      "method": "Efectivo",
+      "id": "n27",
+      "ref": "2023-000017",
+      "createdAt": "2023-12-09T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2023-12-13",
+      "amountCents": 18500,
+      "method": "Bizum",
+      "id": "n28",
+      "ref": "2023-000018",
+      "createdAt": "2023-12-13T09:00:00.000Z"
+    },
+    {
+      "donorId": "d5",
+      "date": "2023-12-15",
+      "amountCents": 19000,
+      "method": "Efectivo",
+      "id": "n29",
+      "ref": "2023-000019",
+      "createdAt": "2023-12-15T09:00:00.000Z"
+    },
+    {
+      "donorId": "d6",
+      "date": "2023-12-24",
+      "amountCents": 21500,
+      "method": "Domiciliación",
+      "id": "n30",
+      "ref": "2023-000020",
+      "createdAt": "2023-12-24T09:00:00.000Z"
+    },
+    {
+      "donorId": "d30",
+      "date": "2024-04-07",
+      "amountCents": 200000,
+      "method": "Transferencia",
+      "id": "n31",
+      "ref": "2024-000001",
+      "createdAt": "2024-04-07T09:00:00.000Z"
+    },
+    {
+      "donorId": "d11",
+      "date": "2024-04-17",
+      "amountCents": 1000,
+      "method": "Bizum",
+      "id": "n32",
+      "ref": "2024-000002",
+      "createdAt": "2024-04-17T09:00:00.000Z"
+    },
+    {
+      "donorId": "d31",
+      "date": "2024-05-03",
+      "amountCents": 130000,
+      "method": "Transferencia",
+      "id": "n33",
+      "ref": "2024-000003",
+      "createdAt": "2024-05-03T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2024-05-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n34",
+      "ref": "2024-000004",
+      "createdAt": "2024-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2024-06-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n35",
+      "ref": "2024-000005",
+      "createdAt": "2024-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2024-06-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n36",
+      "ref": "2024-000006",
+      "createdAt": "2024-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2024-06-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n37",
+      "ref": "2024-000007",
+      "createdAt": "2024-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d27",
+      "date": "2024-06-18",
+      "amountCents": 60000,
+      "method": "Transferencia",
+      "id": "n38",
+      "ref": "2024-000008",
+      "createdAt": "2024-06-18T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2024-07-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n39",
+      "ref": "2024-000009",
+      "createdAt": "2024-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2024-07-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n40",
+      "ref": "2024-000010",
+      "createdAt": "2024-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d26",
+      "date": "2024-07-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p6",
+      "id": "n41",
+      "ref": "2024-000011",
+      "createdAt": "2024-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2024-07-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n42",
+      "ref": "2024-000012",
+      "createdAt": "2024-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2024-08-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n43",
+      "ref": "2024-000013",
+      "createdAt": "2024-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2024-08-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n44",
+      "ref": "2024-000014",
+      "createdAt": "2024-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2024-08-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n45",
+      "ref": "2024-000015",
+      "createdAt": "2024-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2024-09-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n46",
+      "ref": "2024-000016",
+      "createdAt": "2024-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2024-09-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n47",
+      "ref": "2024-000017",
+      "createdAt": "2024-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2024-09-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n48",
+      "ref": "2024-000018",
+      "createdAt": "2024-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2024-10-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n49",
+      "ref": "2024-000019",
+      "createdAt": "2024-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2024-10-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n50",
+      "ref": "2024-000020",
+      "createdAt": "2024-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d26",
+      "date": "2024-10-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p6",
+      "id": "n51",
+      "ref": "2024-000021",
+      "createdAt": "2024-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2024-10-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n52",
+      "ref": "2024-000022",
+      "createdAt": "2024-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d29",
+      "date": "2024-10-18",
+      "amountCents": 190000,
+      "method": "Transferencia",
+      "id": "n53",
+      "ref": "2024-000023",
+      "createdAt": "2024-10-18T09:00:00.000Z"
+    },
+    {
+      "donorId": "d5",
+      "date": "2024-11-03",
+      "amountCents": 19000,
+      "method": "Bizum",
+      "id": "n54",
+      "ref": "2024-000024",
+      "createdAt": "2024-11-03T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2024-11-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n55",
+      "ref": "2024-000025",
+      "createdAt": "2024-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2024-11-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n56",
+      "ref": "2024-000026",
+      "createdAt": "2024-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2024-11-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n57",
+      "ref": "2024-000027",
+      "createdAt": "2024-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d6",
+      "date": "2024-11-14",
+      "amountCents": 24000,
+      "method": "Bizum",
+      "id": "n58",
+      "ref": "2024-000028",
+      "createdAt": "2024-11-14T09:00:00.000Z"
+    },
+    {
+      "donorId": "d3",
+      "date": "2024-11-19",
+      "amountCents": 18000,
+      "method": "Transferencia",
+      "id": "n59",
+      "ref": "2024-000029",
+      "createdAt": "2024-11-19T09:00:00.000Z"
+    },
+    {
+      "donorId": "d7",
+      "date": "2024-11-23",
+      "amountCents": 26000,
+      "method": "Domiciliación",
+      "id": "n60",
+      "ref": "2024-000030",
+      "createdAt": "2024-11-23T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2024-11-27",
+      "amountCents": 21000,
+      "method": "Tarjeta",
+      "id": "n61",
+      "ref": "2024-000031",
+      "createdAt": "2024-11-27T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2024-12-01",
+      "amountCents": 31500,
+      "method": "Bizum",
+      "id": "n62",
+      "ref": "2024-000032",
+      "createdAt": "2024-12-01T09:00:00.000Z"
+    },
+    {
+      "donorId": "d4",
+      "date": "2024-12-03",
+      "amountCents": 12000,
+      "method": "Transferencia",
+      "id": "n63",
+      "ref": "2024-000033",
+      "createdAt": "2024-12-03T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2024-12-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n64",
+      "ref": "2024-000034",
+      "createdAt": "2024-12-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2024-12-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n65",
+      "ref": "2024-000035",
+      "createdAt": "2024-12-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2024-12-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n66",
+      "ref": "2024-000036",
+      "createdAt": "2024-12-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d8",
+      "date": "2024-12-12",
+      "amountCents": 28500,
+      "method": "Efectivo",
+      "id": "n67",
+      "ref": "2024-000037",
+      "createdAt": "2024-12-12T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-01-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n68",
+      "ref": "2025-000001",
+      "createdAt": "2025-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-01-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n69",
+      "ref": "2025-000002",
+      "createdAt": "2025-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-01-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n70",
+      "ref": "2025-000003",
+      "createdAt": "2025-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d26",
+      "date": "2025-01-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p6",
+      "id": "n71",
+      "ref": "2025-000004",
+      "createdAt": "2025-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-01-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n72",
+      "ref": "2025-000005",
+      "createdAt": "2025-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-01-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n73",
+      "ref": "2025-000006",
+      "createdAt": "2025-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d29",
+      "date": "2025-02-03",
+      "amountCents": 50000,
+      "method": "Transferencia",
+      "id": "n74",
+      "ref": "2025-000007",
+      "createdAt": "2025-02-03T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-02-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n75",
+      "ref": "2025-000008",
+      "createdAt": "2025-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-02-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n76",
+      "ref": "2025-000009",
+      "createdAt": "2025-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d23",
+      "date": "2025-02-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p3",
+      "id": "n77",
+      "ref": "2025-000010",
+      "createdAt": "2025-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-02-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n78",
+      "ref": "2025-000011",
+      "createdAt": "2025-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-02-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n79",
+      "ref": "2025-000012",
+      "createdAt": "2025-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-02-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n80",
+      "ref": "2025-000013",
+      "createdAt": "2025-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d20",
+      "date": "2025-02-16",
+      "amountCents": 4500,
+      "method": "Tarjeta",
+      "id": "n81",
+      "ref": "2025-000014",
+      "createdAt": "2025-02-16T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-03-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n82",
+      "ref": "2025-000015",
+      "createdAt": "2025-03-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-03-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n83",
+      "ref": "2025-000016",
+      "createdAt": "2025-03-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-03-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n84",
+      "ref": "2025-000017",
+      "createdAt": "2025-03-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-03-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n85",
+      "ref": "2025-000018",
+      "createdAt": "2025-03-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-03-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n86",
+      "ref": "2025-000019",
+      "createdAt": "2025-03-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d30",
+      "date": "2025-03-26",
+      "amountCents": 90000,
+      "method": "Transferencia",
+      "id": "n87",
+      "ref": "2025-000020",
+      "createdAt": "2025-03-26T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-04-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n88",
+      "ref": "2025-000021",
+      "createdAt": "2025-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-04-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n89",
+      "ref": "2025-000022",
+      "createdAt": "2025-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-04-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n90",
+      "ref": "2025-000023",
+      "createdAt": "2025-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d26",
+      "date": "2025-04-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p6",
+      "id": "n91",
+      "ref": "2025-000024",
+      "createdAt": "2025-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-04-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n92",
+      "ref": "2025-000025",
+      "createdAt": "2025-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-04-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n93",
+      "ref": "2025-000026",
+      "createdAt": "2025-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d31",
+      "date": "2025-04-06",
+      "amountCents": 140000,
+      "method": "Transferencia",
+      "id": "n94",
+      "ref": "2025-000027",
+      "createdAt": "2025-04-06T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-05-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n95",
+      "ref": "2025-000028",
+      "createdAt": "2025-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-05-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n96",
+      "ref": "2025-000029",
+      "createdAt": "2025-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d23",
+      "date": "2025-05-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p3",
+      "id": "n97",
+      "ref": "2025-000030",
+      "createdAt": "2025-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-05-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n98",
+      "ref": "2025-000031",
+      "createdAt": "2025-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2025-05-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n99",
+      "ref": "2025-000032",
+      "createdAt": "2025-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-05-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n100",
+      "ref": "2025-000033",
+      "createdAt": "2025-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-05-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n101",
+      "ref": "2025-000034",
+      "createdAt": "2025-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d28",
+      "date": "2025-05-20",
+      "amountCents": 70000,
+      "method": "Transferencia",
+      "id": "n102",
+      "ref": "2025-000035",
+      "createdAt": "2025-05-20T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-06-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n103",
+      "ref": "2025-000036",
+      "createdAt": "2025-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-06-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n104",
+      "ref": "2025-000037",
+      "createdAt": "2025-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-06-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n105",
+      "ref": "2025-000038",
+      "createdAt": "2025-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2025-06-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n106",
+      "ref": "2025-000039",
+      "createdAt": "2025-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-06-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n107",
+      "ref": "2025-000040",
+      "createdAt": "2025-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-06-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n108",
+      "ref": "2025-000041",
+      "createdAt": "2025-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-07-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n109",
+      "ref": "2025-000042",
+      "createdAt": "2025-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-07-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n110",
+      "ref": "2025-000043",
+      "createdAt": "2025-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-07-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n111",
+      "ref": "2025-000044",
+      "createdAt": "2025-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2025-07-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n112",
+      "ref": "2025-000045",
+      "createdAt": "2025-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d26",
+      "date": "2025-07-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p6",
+      "id": "n113",
+      "ref": "2025-000046",
+      "createdAt": "2025-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-07-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n114",
+      "ref": "2025-000047",
+      "createdAt": "2025-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-07-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n115",
+      "ref": "2025-000048",
+      "createdAt": "2025-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d27",
+      "date": "2025-07-20",
+      "amountCents": 50000,
+      "method": "Transferencia",
+      "id": "n116",
+      "ref": "2025-000049",
+      "createdAt": "2025-07-20T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-08-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n117",
+      "ref": "2025-000050",
+      "createdAt": "2025-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-08-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n118",
+      "ref": "2025-000051",
+      "createdAt": "2025-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d23",
+      "date": "2025-08-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p3",
+      "id": "n119",
+      "ref": "2025-000052",
+      "createdAt": "2025-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-08-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n120",
+      "ref": "2025-000053",
+      "createdAt": "2025-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2025-08-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n121",
+      "ref": "2025-000054",
+      "createdAt": "2025-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-08-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n122",
+      "ref": "2025-000055",
+      "createdAt": "2025-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-08-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n123",
+      "ref": "2025-000056",
+      "createdAt": "2025-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d16",
+      "date": "2025-08-12",
+      "amountCents": 3500,
+      "method": "Bizum",
+      "id": "n124",
+      "ref": "2025-000057",
+      "createdAt": "2025-08-12T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-09-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n125",
+      "ref": "2025-000058",
+      "createdAt": "2025-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-09-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n126",
+      "ref": "2025-000059",
+      "createdAt": "2025-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-09-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n127",
+      "ref": "2025-000060",
+      "createdAt": "2025-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2025-09-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n128",
+      "ref": "2025-000061",
+      "createdAt": "2025-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-09-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n129",
+      "ref": "2025-000062",
+      "createdAt": "2025-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-09-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n130",
+      "ref": "2025-000063",
+      "createdAt": "2025-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d18",
+      "date": "2025-09-06",
+      "amountCents": 2000,
+      "method": "Tarjeta",
+      "id": "n131",
+      "ref": "2025-000064",
+      "createdAt": "2025-09-06T09:00:00.000Z"
+    },
+    {
+      "donorId": "d14",
+      "date": "2025-09-10",
+      "amountCents": 5500,
+      "method": "Transferencia",
+      "id": "n132",
+      "ref": "2025-000065",
+      "createdAt": "2025-09-10T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-10-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n133",
+      "ref": "2025-000066",
+      "createdAt": "2025-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-10-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n134",
+      "ref": "2025-000067",
+      "createdAt": "2025-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-10-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n135",
+      "ref": "2025-000068",
+      "createdAt": "2025-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2025-10-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n136",
+      "ref": "2025-000069",
+      "createdAt": "2025-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d26",
+      "date": "2025-10-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p6",
+      "id": "n137",
+      "ref": "2025-000070",
+      "createdAt": "2025-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-10-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n138",
+      "ref": "2025-000071",
+      "createdAt": "2025-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-10-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n139",
+      "ref": "2025-000072",
+      "createdAt": "2025-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d6",
+      "date": "2025-11-01",
+      "amountCents": 26500,
+      "method": "Transferencia",
+      "id": "n140",
+      "ref": "2025-000073",
+      "createdAt": "2025-11-01T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-11-05",
+      "amountCents": 21000,
+      "method": "Transferencia",
+      "id": "n141",
+      "ref": "2025-000074",
+      "createdAt": "2025-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-11-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n142",
+      "ref": "2025-000075",
+      "createdAt": "2025-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-11-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n143",
+      "ref": "2025-000076",
+      "createdAt": "2025-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d23",
+      "date": "2025-11-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p3",
+      "id": "n144",
+      "ref": "2025-000077",
+      "createdAt": "2025-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-11-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n145",
+      "ref": "2025-000078",
+      "createdAt": "2025-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2025-11-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n146",
+      "ref": "2025-000079",
+      "createdAt": "2025-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-11-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n147",
+      "ref": "2025-000080",
+      "createdAt": "2025-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-11-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n148",
+      "ref": "2025-000081",
+      "createdAt": "2025-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d5",
+      "date": "2025-11-06",
+      "amountCents": 21500,
+      "method": "Efectivo",
+      "id": "n149",
+      "ref": "2025-000082",
+      "createdAt": "2025-11-06T09:00:00.000Z"
+    },
+    {
+      "donorId": "d7",
+      "date": "2025-11-07",
+      "amountCents": 28500,
+      "method": "Transferencia",
+      "id": "n150",
+      "ref": "2025-000083",
+      "createdAt": "2025-11-07T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-11-08",
+      "amountCents": 34000,
+      "method": "Bizum",
+      "id": "n151",
+      "ref": "2025-000084",
+      "createdAt": "2025-11-08T09:00:00.000Z"
+    },
+    {
+      "donorId": "d4",
+      "date": "2025-12-03",
+      "amountCents": 14500,
+      "method": "Transferencia",
+      "id": "n152",
+      "ref": "2025-000085",
+      "createdAt": "2025-12-03T09:00:00.000Z"
+    },
+    {
+      "donorId": "d3",
+      "date": "2025-12-05",
+      "amountCents": 18000,
+      "method": "Bizum",
+      "id": "n153",
+      "ref": "2025-000086",
+      "createdAt": "2025-12-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2025-12-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n154",
+      "ref": "2025-000087",
+      "createdAt": "2025-12-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2025-12-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n155",
+      "ref": "2025-000088",
+      "createdAt": "2025-12-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2025-12-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n156",
+      "ref": "2025-000089",
+      "createdAt": "2025-12-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2025-12-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n157",
+      "ref": "2025-000090",
+      "createdAt": "2025-12-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2025-12-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n158",
+      "ref": "2025-000091",
+      "createdAt": "2025-12-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2025-12-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n159",
+      "ref": "2025-000092",
+      "createdAt": "2025-12-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d8",
+      "date": "2025-12-06",
+      "amountCents": 28500,
+      "method": "Tarjeta",
+      "id": "n160",
+      "ref": "2025-000093",
+      "createdAt": "2025-12-06T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-01-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n161",
+      "ref": "2026-000001",
+      "createdAt": "2026-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-01-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n162",
+      "ref": "2026-000002",
+      "createdAt": "2026-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2026-01-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n163",
+      "ref": "2026-000003",
+      "createdAt": "2026-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2026-01-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n164",
+      "ref": "2026-000004",
+      "createdAt": "2026-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d26",
+      "date": "2026-01-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p6",
+      "id": "n165",
+      "ref": "2026-000005",
+      "createdAt": "2026-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-01-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n166",
+      "ref": "2026-000006",
+      "createdAt": "2026-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-01-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n167",
+      "ref": "2026-000007",
+      "createdAt": "2026-01-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d31",
+      "date": "2026-01-06",
+      "amountCents": 160000,
+      "method": "Transferencia",
+      "id": "n168",
+      "ref": "2026-000008",
+      "createdAt": "2026-01-06T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-02-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n169",
+      "ref": "2026-000009",
+      "createdAt": "2026-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-02-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n170",
+      "ref": "2026-000010",
+      "createdAt": "2026-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d23",
+      "date": "2026-02-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p3",
+      "id": "n171",
+      "ref": "2026-000011",
+      "createdAt": "2026-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2026-02-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n172",
+      "ref": "2026-000012",
+      "createdAt": "2026-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2026-02-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n173",
+      "ref": "2026-000013",
+      "createdAt": "2026-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-02-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n174",
+      "ref": "2026-000014",
+      "createdAt": "2026-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-02-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n175",
+      "ref": "2026-000015",
+      "createdAt": "2026-02-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-03-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n176",
+      "ref": "2026-000016",
+      "createdAt": "2026-03-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-03-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n177",
+      "ref": "2026-000017",
+      "createdAt": "2026-03-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2026-03-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n178",
+      "ref": "2026-000018",
+      "createdAt": "2026-03-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2026-03-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n179",
+      "ref": "2026-000019",
+      "createdAt": "2026-03-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-03-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n180",
+      "ref": "2026-000020",
+      "createdAt": "2026-03-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-03-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n181",
+      "ref": "2026-000021",
+      "createdAt": "2026-03-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d16",
+      "date": "2026-03-17",
+      "amountCents": 15000,
+      "method": "Efectivo",
+      "id": "n182",
+      "ref": "2026-000022",
+      "createdAt": "2026-03-17T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-03-19",
+      "amountCents": 5500,
+      "method": "Tarjeta",
+      "id": "n183",
+      "ref": "2026-000023",
+      "createdAt": "2026-03-19T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-03-26",
+      "amountCents": 19000,
+      "method": "Tarjeta",
+      "id": "n184",
+      "ref": "2026-000024",
+      "createdAt": "2026-03-26T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-04-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n185",
+      "ref": "2026-000025",
+      "createdAt": "2026-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-04-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n186",
+      "ref": "2026-000026",
+      "createdAt": "2026-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2026-04-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n187",
+      "ref": "2026-000027",
+      "createdAt": "2026-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2026-04-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n188",
+      "ref": "2026-000028",
+      "createdAt": "2026-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d26",
+      "date": "2026-04-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p6",
+      "id": "n189",
+      "ref": "2026-000029",
+      "createdAt": "2026-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-04-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n190",
+      "ref": "2026-000030",
+      "createdAt": "2026-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-04-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n191",
+      "ref": "2026-000031",
+      "createdAt": "2026-04-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d10",
+      "date": "2026-04-17",
+      "amountCents": 19000,
+      "method": "Tarjeta",
+      "id": "n192",
+      "ref": "2026-000032",
+      "createdAt": "2026-04-17T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-05-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n193",
+      "ref": "2026-000033",
+      "createdAt": "2026-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-05-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n194",
+      "ref": "2026-000034",
+      "createdAt": "2026-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d23",
+      "date": "2026-05-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p3",
+      "id": "n195",
+      "ref": "2026-000035",
+      "createdAt": "2026-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2026-05-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n196",
+      "ref": "2026-000036",
+      "createdAt": "2026-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2026-05-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n197",
+      "ref": "2026-000037",
+      "createdAt": "2026-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-05-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n198",
+      "ref": "2026-000038",
+      "createdAt": "2026-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-05-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n199",
+      "ref": "2026-000039",
+      "createdAt": "2026-05-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d17",
+      "date": "2026-05-18",
+      "amountCents": 12000,
+      "method": "Tarjeta",
+      "id": "n200",
+      "ref": "2026-000040",
+      "createdAt": "2026-05-18T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-06-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n201",
+      "ref": "2026-000041",
+      "createdAt": "2026-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-06-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n202",
+      "ref": "2026-000042",
+      "createdAt": "2026-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2026-06-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n203",
+      "ref": "2026-000043",
+      "createdAt": "2026-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2026-06-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n204",
+      "ref": "2026-000044",
+      "createdAt": "2026-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-06-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n205",
+      "ref": "2026-000045",
+      "createdAt": "2026-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-06-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n206",
+      "ref": "2026-000046",
+      "createdAt": "2026-06-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-06-16",
+      "amountCents": 11500,
+      "method": "Bizum",
+      "id": "n207",
+      "ref": "2026-000047",
+      "createdAt": "2026-06-16T09:00:00.000Z"
+    },
+    {
+      "donorId": "d19",
+      "date": "2026-06-24",
+      "amountCents": 6000,
+      "method": "Domiciliación",
+      "id": "n208",
+      "ref": "2026-000048",
+      "createdAt": "2026-06-24T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-07-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n209",
+      "ref": "2026-000049",
+      "createdAt": "2026-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-07-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n210",
+      "ref": "2026-000050",
+      "createdAt": "2026-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2026-07-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n211",
+      "ref": "2026-000051",
+      "createdAt": "2026-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2026-07-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n212",
+      "ref": "2026-000052",
+      "createdAt": "2026-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d26",
+      "date": "2026-07-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p6",
+      "id": "n213",
+      "ref": "2026-000053",
+      "createdAt": "2026-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-07-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n214",
+      "ref": "2026-000054",
+      "createdAt": "2026-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-07-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n215",
+      "ref": "2026-000055",
+      "createdAt": "2026-07-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-08-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n216",
+      "ref": "2026-000056",
+      "createdAt": "2026-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-08-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n217",
+      "ref": "2026-000057",
+      "createdAt": "2026-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d23",
+      "date": "2026-08-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p3",
+      "id": "n218",
+      "ref": "2026-000058",
+      "createdAt": "2026-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2026-08-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n219",
+      "ref": "2026-000059",
+      "createdAt": "2026-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2026-08-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n220",
+      "ref": "2026-000060",
+      "createdAt": "2026-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-08-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n221",
+      "ref": "2026-000061",
+      "createdAt": "2026-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-08-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n222",
+      "ref": "2026-000062",
+      "createdAt": "2026-08-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d12",
+      "date": "2026-08-07",
+      "amountCents": 16000,
+      "method": "Efectivo",
+      "id": "n223",
+      "ref": "2026-000063",
+      "createdAt": "2026-08-07T09:00:00.000Z"
+    },
+    {
+      "donorId": "d17",
+      "date": "2026-08-24",
+      "amountCents": 6000,
+      "method": "Transferencia",
+      "id": "n224",
+      "ref": "2026-000064",
+      "createdAt": "2026-08-24T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-09-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n225",
+      "ref": "2026-000065",
+      "createdAt": "2026-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-09-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n226",
+      "ref": "2026-000066",
+      "createdAt": "2026-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2026-09-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n227",
+      "ref": "2026-000067",
+      "createdAt": "2026-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2026-09-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n228",
+      "ref": "2026-000068",
+      "createdAt": "2026-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-09-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n229",
+      "ref": "2026-000069",
+      "createdAt": "2026-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-09-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n230",
+      "ref": "2026-000070",
+      "createdAt": "2026-09-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-10-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n231",
+      "ref": "2026-000071",
+      "createdAt": "2026-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-10-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n232",
+      "ref": "2026-000072",
+      "createdAt": "2026-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2026-10-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n233",
+      "ref": "2026-000073",
+      "createdAt": "2026-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2026-10-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n234",
+      "ref": "2026-000074",
+      "createdAt": "2026-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d26",
+      "date": "2026-10-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p6",
+      "id": "n235",
+      "ref": "2026-000075",
+      "createdAt": "2026-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-10-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n236",
+      "ref": "2026-000076",
+      "createdAt": "2026-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-10-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n237",
+      "ref": "2026-000077",
+      "createdAt": "2026-10-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d7",
+      "date": "2026-11-01",
+      "amountCents": 31000,
+      "method": "Tarjeta",
+      "id": "n238",
+      "ref": "2026-000078",
+      "createdAt": "2026-11-01T09:00:00.000Z"
+    },
+    {
+      "donorId": "d21",
+      "date": "2026-11-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p1",
+      "id": "n239",
+      "ref": "2026-000079",
+      "createdAt": "2026-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d22",
+      "date": "2026-11-05",
+      "amountCents": 1200,
+      "method": "Domiciliación",
+      "planId": "p2",
+      "id": "n240",
+      "ref": "2026-000080",
+      "createdAt": "2026-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d23",
+      "date": "2026-11-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p3",
+      "id": "n241",
+      "ref": "2026-000081",
+      "createdAt": "2026-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d24",
+      "date": "2026-11-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p4",
+      "id": "n242",
+      "ref": "2026-000082",
+      "createdAt": "2026-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d25",
+      "date": "2026-11-05",
+      "amountCents": 1000,
+      "method": "Domiciliación",
+      "planId": "p5",
+      "id": "n243",
+      "ref": "2026-000083",
+      "createdAt": "2026-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-11-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p7",
+      "id": "n244",
+      "ref": "2026-000084",
+      "createdAt": "2026-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-11-05",
+      "amountCents": 1500,
+      "method": "Domiciliación",
+      "planId": "p8",
+      "id": "n245",
+      "ref": "2026-000085",
+      "createdAt": "2026-11-05T09:00:00.000Z"
+    },
+    {
+      "donorId": "d29",
+      "date": "2026-11-06",
+      "amountCents": 100000,
+      "method": "Transferencia",
+      "id": "n246",
+      "ref": "2026-000086",
+      "createdAt": "2026-11-06T09:00:00.000Z"
+    },
+    {
+      "donorId": "d5",
+      "date": "2026-11-12",
+      "amountCents": 21500,
+      "method": "Transferencia",
+      "id": "n247",
+      "ref": "2026-000087",
+      "createdAt": "2026-11-12T09:00:00.000Z"
+    },
+    {
+      "donorId": "d6",
+      "date": "2026-11-17",
+      "amountCents": 29000,
+      "method": "Transferencia",
+      "id": "n248",
+      "ref": "2026-000088",
+      "createdAt": "2026-11-17T09:00:00.000Z"
+    },
+    {
+      "donorId": "d8",
+      "date": "2026-11-17",
+      "amountCents": 31000,
+      "method": "Bizum",
+      "id": "n249",
+      "ref": "2026-000089",
+      "createdAt": "2026-11-17T09:00:00.000Z"
+    },
+    {
+      "donorId": "d4",
+      "date": "2026-11-21",
+      "amountCents": 17000,
+      "method": "Efectivo",
+      "id": "n250",
+      "ref": "2026-000090",
+      "createdAt": "2026-11-21T09:00:00.000Z"
+    },
+    {
+      "donorId": "d2",
+      "date": "2026-11-26",
+      "amountCents": 34000,
+      "method": "Tarjeta",
+      "id": "n251",
+      "ref": "2026-000091",
+      "createdAt": "2026-11-26T09:00:00.000Z"
+    },
+    {
+      "donorId": "d3",
+      "date": "2026-12-18",
+      "amountCents": 20500,
+      "method": "Tarjeta",
+      "id": "n252",
+      "ref": "2026-000092",
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "donorId": "d27",
+      "date": "2026-12-23",
+      "amountCents": 220000,
+      "method": "Transferencia",
+      "id": "n253",
+      "ref": "2026-000093",
+      "createdAt": "2026-12-23T09:00:00.000Z"
+    },
+    {
+      "donorId": "d1",
+      "date": "2026-12-25",
+      "amountCents": 23500,
+      "method": "Transferencia",
+      "id": "n254",
+      "ref": "2026-000094",
+      "createdAt": "2026-12-25T09:00:00.000Z"
+    }
+  ],
+  "plans": [
+    {
+      "id": "p1",
+      "donorId": "d21",
+      "amountCents": 1200,
+      "frequency": "mensual",
+      "method": "Domiciliación",
+      "startDate": "2024-05-05",
+      "active": true
+    },
+    {
+      "id": "p2",
+      "donorId": "d22",
+      "amountCents": 1200,
+      "frequency": "mensual",
+      "method": "Domiciliación",
+      "startDate": "2024-06-05",
+      "active": true
+    },
+    {
+      "id": "p3",
+      "donorId": "d23",
+      "amountCents": 1000,
+      "frequency": "trimestral",
+      "method": "Domiciliación",
+      "startDate": "2025-02-05",
+      "active": true
+    },
+    {
+      "id": "p4",
+      "donorId": "d24",
+      "amountCents": 1500,
+      "frequency": "mensual",
+      "method": "Domiciliación",
+      "startDate": "2025-01-05",
+      "active": true
+    },
+    {
+      "id": "p5",
+      "donorId": "d25",
+      "amountCents": 1000,
+      "frequency": "mensual",
+      "method": "Domiciliación",
+      "startDate": "2025-05-05",
+      "active": false
+    },
+    {
+      "id": "p6",
+      "donorId": "d26",
+      "amountCents": 1000,
+      "frequency": "trimestral",
+      "method": "Domiciliación",
+      "startDate": "2024-07-05",
+      "active": true
+    },
+    {
+      "id": "p7",
+      "donorId": "d1",
+      "amountCents": 1500,
+      "frequency": "mensual",
+      "method": "Domiciliación",
+      "startDate": "2024-06-05",
+      "active": true
+    },
+    {
+      "id": "p8",
+      "donorId": "d2",
+      "amountCents": 1500,
+      "frequency": "mensual",
+      "method": "Domiciliación",
+      "startDate": "2025-01-05",
+      "active": true
+    }
+  ]
+}

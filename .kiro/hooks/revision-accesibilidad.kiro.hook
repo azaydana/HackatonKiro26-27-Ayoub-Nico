@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Revisión de accesibilidad de vistas",
+  "description": "Al guardar una vista o los estilos, revisa los criterios mínimos WCAG 2.1 AA del steering.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/js/views/**/*.js", "src/js/ui/**/*.js", "src/css/**/*.css", "src/index.html"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Revisa el fichero modificado contra .kiro/steering/accesibilidad.md, responsive.md y proteccion-datos.md: etiquetas en campos, un solo h1, foco visible, contraste con los tokens de src/css/styles.css, objetivos de 44 px, tablas con caption y data-label, información básica RGPD y casilla sin marcar en formularios con datos personales, y salida escapada con html``. Enumera solo los incumplimientos con la línea y la corrección."
+  }
+}

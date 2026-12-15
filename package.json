@@ -1,0 +1,14 @@
+{
+  "name": "nube-comun-donaciones",
+  "version": "1.0.0",
+  "description": "Prototipo: registro de donaciones y certificados fiscales (Ley 49/2002) para ONG. Hackathon Kiro AWS × Campus Digital FP.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "seed": "node scripts/generate-seed.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

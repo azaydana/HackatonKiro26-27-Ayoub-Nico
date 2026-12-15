@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; margin: 1rem; background: #eef1f2; color: #1b1f23; }
+.frames { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; }
+figure { margin: 0; }
+figcaption { font-weight: 700; margin-bottom: .25rem; }
+iframe { border: 2px solid #4a5560; background: #fff; }
