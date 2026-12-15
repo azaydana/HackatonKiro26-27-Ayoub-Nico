@@ -10,6 +10,7 @@
 
 *Briefing interno*
 
+Miembros: Ayoub Zaydan y Nicolás Pernia
 
 ## 1. El reto
 
