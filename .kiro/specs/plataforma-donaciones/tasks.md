@@ -39,6 +39,10 @@
   - [x] 6.6 Certificados individual y anual — _Req 4, 5, 6_
   - [x] 6.7 Simulador con donante registrado — _Req 8.2_
   - [x] 6.8 Exportación modelo 182 (TXT + CSV + vista previa) — _Req 9_
+- [x] 6.9 Pasarela de pago en modo pruebas (tarjeta, Bizum, SEPA) con validaciones, estado de proceso y referencia — _Req 14_
+  - [x] 6.9.1 `domain/payments.js` + tests
+  - [x] 6.9.2 Paso «Pago seguro» en el formulario de donación (también con sesión iniciada)
+  - [x] 6.9.3 Mostrar el medio de pago en confirmación, Mi área y panel
 - [x] 7. Datos sintéticos (`scripts/generate-seed.mjs` → `data/seed.json`) — _Req 13.1_
 - [x] 8. Verificación con Chrome DevTools: 320/375/768/1024/1440 px, teclado, contraste — _Req 10, 11_
 - [x] 9. README (arranque + listas de comprobación) y guion del pitch

@@ -9,6 +9,7 @@ import { formatCents } from '../domain/money.js';
 import { donorDisplayName, formatAddress } from '../domain/certificate.js';
 import { totalsByYear, isRecurrent } from '../domain/deduction.js';
 import { downloadText } from '../ui/download.js';
+import { paymentLabel } from '../domain/payments.js';
 import { render } from '../ui/router.js';
 
 let attempts = 0;
@@ -39,7 +40,7 @@ export function donorAreaView() {
       <section aria-labelledby="h-hist">
         <h2 id="h-hist">Historial de donaciones</h2>
         ${table({ caption: 'Mis donaciones', captionHidden: true, columns: [
-          { key: 'date', label: 'Fecha' }, { key: 'amount', label: 'Importe', align: 'right', render: (d) => formatCents(d.amountCents) }, { key: 'method', label: 'Forma de pago' },
+          { key: 'date', label: 'Fecha' }, { key: 'amount', label: 'Importe', align: 'right', render: (d) => formatCents(d.amountCents) }, { key: 'method', label: 'Forma de pago', render: (d) => paymentLabel(d) },
           { key: 'cert', label: 'Certificado', render: (d) => html`<a href="#/certificado/individual/${d.id}">Ver<span class="visually-hidden"> certificado de ${d.date}</span></a>` }],
           rows: donations })}
       </section>

@@ -160,10 +160,11 @@ function nextRef(year) {
   return `${year}-${String(n + 1).padStart(6, '0')}`;
 }
 
-export function createDonation({ donorId, date, amountCents, method, planId }, { silent = false } = {}) {
+export function createDonation({ donorId, date, amountCents, method, planId, payment }, { silent = false } = {}) {
   const errors = validateDonation({ donorId, date, amountCents, method });
   if (Object.keys(errors).length) throw new ValidationError(errors);
-  const d = { id: uid('n'), ref: nextRef(date.slice(0, 4)), donorId, date, amountCents, method, ...(planId ? { planId } : {}), createdAt: new Date().toISOString() };
+  // Req 14.4: `payment` solo contiene marca, últimos 4 dígitos / IBAN enmascarado y referencia
+  const d = { id: uid('n'), ref: nextRef(date.slice(0, 4)), donorId, date, amountCents, method, ...(planId ? { planId } : {}), ...(payment ? { payment } : {}), createdAt: new Date().toISOString() };
   db.donations.push(d);
   if (!silent) save('Donación registrada');
   return d;
@@ -171,11 +172,11 @@ export function createDonation({ donorId, date, amountCents, method, planId }, {
 
 // ---------- Periódicas (Req 7)
 export const getPlans = () => db.plans;
-export function createPlan({ donorId, amountCents, frequency, method, startDate }) {
+export function createPlan({ donorId, amountCents, frequency, method, startDate, payment }) {
   const errors = validateDonation({ donorId, date: startDate, amountCents, method });
   if (!FREQUENCIES[frequency]) errors.frequency = 'Selecciona la periodicidad.';
   if (Object.keys(errors).length) throw new ValidationError(errors);
-  const p = { id: uid('p'), donorId, amountCents, frequency, method, startDate, active: true };
+  const p = { id: uid('p'), donorId, amountCents, frequency, method, startDate, active: true, ...(payment ? { payment: { ...payment, reference: undefined } } : {}) };
   db.plans.push(p);
   save('Donación periódica creada');
   return p;
@@ -186,7 +187,7 @@ export function pendingAll() {
 }
 export function registerPending() {
   const list = pendingAll();
-  list.forEach(({ plan, date }) => createDonation({ donorId: plan.donorId, date, amountCents: plan.amountCents, method: plan.method, planId: plan.id }, { silent: true }));
+  list.forEach(({ plan, date }) => createDonation({ donorId: plan.donorId, date, amountCents: plan.amountCents, method: plan.method, planId: plan.id, ...(plan.payment ? { payment: { ...plan.payment, reference: `CUOTA-${date}` } } : {}) }, { silent: true }));
   save(`Registradas ${list.length} cuotas periódicas`);
   return list.length;
 }

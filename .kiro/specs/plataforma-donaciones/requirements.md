@@ -93,6 +93,17 @@ Glosario: **Entidad** (la ONG donataria), **Donante** (persona física o jurídi
 9. THE SYSTEM SHALL registrar la elección (versión, fecha y hora) y permitir reabrir el aviso desde el pie de todas las páginas para cambiarla.
 10. WHILE la persona esté leyendo una página legal, THE SYSTEM SHALL no tapar el contenido con el aviso; se volverá a mostrar al salir si aún no ha decidido.
 
+### Requisito 14 — Pasarela de pago (modo pruebas)
+**Historia:** Como persona donante quiero pagar con el método que prefiera de forma segura y saber al momento si el pago se ha completado.
+1. THE SYSTEM SHALL ofrecer en la web pública los métodos tarjeta (Visa, Mastercard), Bizum y domiciliación bancaria SEPA.
+2. WHEN se paga con tarjeta, THE SYSTEM SHALL validar titular, número (algoritmo de Luhn), caducidad no vencida y CVC, y mostrar la marca detectada.
+3. WHILE la pasarela esté en modo pruebas, THE SYSTEM SHALL aceptar solo las tarjetas de prueba publicadas, simular rechazos y mostrarlo con la etiqueta «Modo pruebas».
+4. THE SYSTEM SHALL no almacenar nunca el número completo ni el CVC de la tarjeta: solo marca, últimos 4 dígitos y una referencia de pago.
+5. WHEN se elige domiciliación, THE SYSTEM SHALL validar el IBAN (módulo 97), mostrar el texto del mandato SEPA con el identificador de acreedor de la entidad y exigir su aceptación (casilla sin marcar); se guardará el IBAN enmascarado y la referencia del mandato.
+6. IF la donación es periódica, THEN THE SYSTEM SHALL ofrecer solo tarjeta o domiciliación (no Bizum).
+7. WHILE se procesa el pago, THE SYSTEM SHALL bloquear el botón, indicar el progreso de forma accesible (región viva) y, si el pago falla, mostrar el motivo sin registrar la donación.
+8. THE SYSTEM SHALL mostrar la referencia y el medio de pago en la confirmación, en Mi área y en el panel.
+
 ### Requisito 13 — Datos sintéticos y calidad
 1. THE SYSTEM SHALL cargar datos ficticios generados por script (sin NIF reales) y permitir restablecerlos.
 2. THE SYSTEM SHALL disponer de tests automatizados para la lógica de dominio.

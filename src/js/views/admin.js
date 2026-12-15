@@ -15,6 +15,7 @@ import { buildModelo182, modelo182Csv, toLatin1Bytes } from '../domain/modelo182
 import { downloadBytes, downloadText } from '../ui/download.js';
 import { render } from '../ui/router.js';
 import { renderSimulation } from './public.js';
+import { paymentLabel } from '../domain/payments.js';
 
 const MONTHS = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
 const NAV = [['/panel', 'Cuadro de mando'], ['/panel/entidad', 'Ficha de la entidad'], ['/panel/donantes', 'Donantes'], ['/panel/donaciones', 'Donaciones'], ['/panel/periodicas', 'Periódicas'], ['/panel/certificados', 'Certificados'], ['/panel/simulador', 'Simulador IRPF'], ['/panel/modelo-182', 'Modelo 182']];
@@ -219,7 +220,7 @@ export function donorDetailView({ params }) {
       ${years.length ? barChart({ title: 'Donado por ejercicio', labels: years.map(String), values: years.map((y) => byYear[y]), id: 'donor-years' }) : ''}
     </section>
     <h2>Donaciones</h2>
-    ${table({ caption: 'Donaciones de la persona donante', captionHidden: true, columns: [{ key: 'date', label: 'Fecha' }, { key: 'ref', label: 'Referencia' }, { key: 'a', label: 'Importe', align: 'right', render: (x) => formatCents(x.amountCents) }, { key: 'method', label: 'Forma de pago' }, { key: 'p', label: 'Origen', render: (x) => (x.planId ? 'Periódica' : 'Puntual') }, { key: 'c', label: 'Certificado', render: (x) => html`<a href="#/certificado/individual/${x.id}">Individual<span class="visually-hidden"> ${x.ref}</span></a>` }], rows: ds })}
+    ${table({ caption: 'Donaciones de la persona donante', captionHidden: true, columns: [{ key: 'date', label: 'Fecha' }, { key: 'ref', label: 'Referencia' }, { key: 'a', label: 'Importe', align: 'right', render: (x) => formatCents(x.amountCents) }, { key: 'method', label: 'Forma de pago', render: (x) => paymentLabel(x) }, { key: 'p', label: 'Origen', render: (x) => (x.planId ? 'Periódica' : 'Puntual') }, { key: 'c', label: 'Certificado', render: (x) => html`<a href="#/certificado/individual/${x.id}">Individual<span class="visually-hidden"> ${x.ref}</span></a>` }], rows: ds })}
     ${plans.length ? html`<h2>Donaciones periódicas</h2>${plansTable(plans)}` : ''}
   `, (root) => {
     $('#new-code', root).addEventListener('click', async () => {
@@ -250,7 +251,7 @@ export function donationsView({ query }) {
     <form class="toolbar section" id="year-form">${field({ name: 'anio', label: 'Ver ejercicio', options: yearOptions(), value: y })}</form>
     ${table({ caption: `${list.length} donaciones en ${y} · total ${formatCents(list.reduce((s, d) => s + d.amountCents, 0))}`, columns: [
       { key: 'date', label: 'Fecha' }, { key: 'ref', label: 'Referencia' }, { key: 'donor', label: 'Donante', render: (d) => html`<a href="#/panel/donantes/${d.donorId}">${donorName(d.donorId)}</a>` },
-      { key: 'a', label: 'Importe', align: 'right', render: (d) => formatCents(d.amountCents) }, { key: 'method', label: 'Forma de pago' },
+      { key: 'a', label: 'Importe', align: 'right', render: (d) => formatCents(d.amountCents) }, { key: 'method', label: 'Forma de pago', render: (d) => paymentLabel(d) },
       { key: 'c', label: 'Certificado', render: (d) => html`<a href="#/certificado/individual/${d.id}">Ver<span class="visually-hidden"> certificado ${d.ref}</span></a>` }], rows: list })}
   `, (root) => {
     handle($('#donation-form', root), (v) => {

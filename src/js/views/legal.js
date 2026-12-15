@@ -18,7 +18,7 @@ export function legalView({ params }) {
     privacidad: { title: 'Política de privacidad', body: html`
       <p>Versión ${PRIVACY_VERSION}. Guardamos qué versión aceptas y cuándo.</p>
       <h2>¿Quién es el responsable?</h2><p>${e.name}, NIF ${e.nif}, ${formatAddress(e.address)}. Contacto: ${e.email}.</p>
-      <h2>¿Qué datos tratamos?</h2><p>Solo los necesarios: nombre y apellidos o razón social, NIF, domicilio fiscal, donaciones (fecha, importe y forma de pago) y, si nos lo das, tu correo electrónico.</p>
+      <h2>¿Qué datos tratamos?</h2><p>Solo los necesarios: nombre y apellidos o razón social, NIF, domicilio fiscal, donaciones (fecha, importe y forma de pago) y, si nos lo das, tu correo electrónico.</p><p><strong>Datos de pago:</strong> nunca guardamos el número completo ni el código de seguridad (CVC) de tu tarjeta; solo la marca, los 4 últimos dígitos y la referencia del pago. En la domiciliación guardamos el IBAN enmascarado y la referencia del mandato SEPA. Con Bizum no guardamos tu número de móvil.</p>
       <h2>¿Para qué?</h2><ul><li>Gestionar tus donaciones y donaciones periódicas.</li><li>Emitir tus certificados de donación (art. 24 Ley 49/2002).</li><li>Presentar la declaración informativa de donativos (modelo 182) ante la Agencia Tributaria.</li></ul>
       <h2>¿Con qué legitimación?</h2><p>Tu consentimiento (art. 6.1.a RGPD) y el cumplimiento de obligaciones legales tributarias (art. 6.1.c RGPD).</p>
       <h2>¿Cuánto tiempo los guardamos?</h2><p>Mientras mantengas la relación con la entidad y, después, bloqueados durante los plazos de prescripción tributaria (4 años) según el art. 32 de la LOPDGDD.</p>

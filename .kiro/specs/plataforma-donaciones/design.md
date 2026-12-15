@@ -81,6 +81,12 @@ Registro tipo 1 (declarante) y tipo 2 (declarado) de 250 posiciones según el di
 - Ajustes rápidos dentro del aviso (contraste, tamaño, movimiento, lectura fácil) sincronizados con el panel «Accesibilidad»; botón «Escuchar este aviso» con `speechSynthesis`.
 - Botón «Cookies y preferencias» en el pie para reabrirlo. No se muestra sobre las páginas `/legal/*`.
 
+## 9 ter. Pasarela de pago (Req 14)
+- `domain/payments.js` (puro, testeado): Luhn, marca (Visa/Mastercard/Amex), caducidad, CVC, IBAN (módulo 97 y longitud por país), identificador de acreedor SEPA (`ES` + dígitos + `ZZZ` + NIF), móvil español y `authorize()`.
+- **Adaptador**: `authorize({ method, card, iban, phone, amountCents })` devuelve `{ ok, reference, summary, reason }`. Hoy es un simulador en modo pruebas; en producción se sustituiría por un proveedor real (Redsys/TPV virtual, Stripe, Bizum vía banco) desde un backend, sin cambiar la interfaz.
+- Tarjetas de prueba: 4242 4242 4242 4242 y 5555 5555 5555 4444 (aprobadas), 4000 0000 0000 0002 (rechazada), 4000 0000 0000 9995 (fondos insuficientes).
+- Se guarda en la donación `payment = { gateway, reference, label, brand?, last4?, ibanMasked?, mandateRef? }`. Nunca PAN completo ni CVC (PCI DSS). Bizum no guarda el móvil (minimización).
+
 ## 10. Seguridad
 CSP `default-src 'self'` (sin scripts en línea), escape de toda salida, sin `eval`, servidor con lista blanca de directorios y normalización de rutas, sin secretos en el repo (la contraseña del panel se crea en el primer uso).
 

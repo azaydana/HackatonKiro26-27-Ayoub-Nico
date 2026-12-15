@@ -55,6 +55,7 @@ Los datos viven en el `localStorage` del navegador. Para volver al estado inicia
 | Mejora | Donaciones periódicas, cuotas pendientes e histórico por donante | Panel → Periódicas · ficha del donante | Req 7 |
 | Desafío | Simulador IRPF por ejercicio con **detección de donante recurrente** | Desgrava · Panel → Simulador | Req 8 |
 | Desafío | Exportación del **modelo 182** (TXT oficial de 250 posiciones + CSV) | Panel → Modelo 182 | Req 9 |
+| Extra | **Pasarela de pago** en modo pruebas: tarjeta (Luhn, caducidad, CVC, marca), Bizum y domiciliación SEPA con mandato; rechazos simulados, estado «procesando» y justificante | Dona → Pago seguro | Req 14 |
 
 La normativa aplicada y sus fuentes están en [docs/normativa-fiscal.md](docs/normativa-fiscal.md). La página de la AEAT indicada en el reto corresponde al ejercicio 2017, así que el simulador aplica la escala de cada ejercicio: 2016–2019, 2020–2023 y la vigente desde 2024 (80 % de los primeros 250 €, 40 % del resto y 45 % si el donante es recurrente).
 
@@ -139,6 +140,19 @@ Verificada con Chrome DevTools y con el script `scripts/a11y-audit.js` en todas 
 - Logotipo propio: una nube roja con un corazón (`src/assets/logo.svg`), guiño a la nube de AWS.
 - Franja sobre el pie en todas las páginas: «Proyecto creado en el Hackathon Kiro de AWS y Campus Digital FP, con Apser», con los logotipos facilitados por la organización en `images/`. Se describe la relación real (proyecto del hackathon) y no se afirma ningún patrocinio de la ONG ficticia.
 - Tipografía Oswald servida en local (SIL Open Font License, [src/assets/fonts/OFL.txt](src/assets/fonts/OFL.txt)).
+
+### Pasarela de pago (modo pruebas)
+
+No hay conexión con ningún banco: el adaptador `authorize()` de `src/js/domain/payments.js` simula a la pasarela y se podría sustituir por un proveedor real (TPV virtual Redsys, Stripe…) desde un backend sin cambiar la interfaz. Por seguridad solo acepta tarjetas de prueba y muestra la etiqueta «Modo pruebas».
+
+| Método | Datos de prueba | Resultado |
+|---|---|---|
+| Tarjeta | 4242 4242 4242 4242 · 5555 5555 5555 4444 | Aprobada |
+| Tarjeta | 4000 0000 0000 0002 · 4000 0000 0000 9995 | Rechazada / fondos insuficientes |
+| Domiciliación SEPA | IBAN ES28 0000 0000 0012 3456 7890 (entidad 0000, inexistente) | Aprobada, con mandato |
+| Bizum | Cualquier móvil español (6xx/7xx); solo para donaciones puntuales | Aprobada |
+
+Cualquier caducidad futura y CVC de 3 cifras. Nunca se guarda el número completo ni el CVC (PCI DSS): solo marca, 4 últimos dígitos y referencia.
 
 ## 9. Seguridad y buenas prácticas
 
